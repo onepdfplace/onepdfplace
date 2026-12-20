@@ -51,6 +51,10 @@ Found a bug, or a PDF that does not open or edit correctly? Want a tool added? [
 
 Please do not attach private documents to an issue: issues are public.
 
+## Follow
+
+[LinkedIn](https://www.linkedin.com/company/onepdfplace/) · [X](https://x.com/onepdfplace) · [Facebook](https://www.facebook.com/onepdfplace) · [YouTube](https://www.youtube.com/@onepdfplace)
+
 ---
 
 This repository holds this page and the issue tracker. The site's source code is not published here.
